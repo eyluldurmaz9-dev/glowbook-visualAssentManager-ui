@@ -1,0 +1,511 @@
+Create a complete, high-resolution, production-ready, visually rich UI/UX design presentation for a premium beauty salon appointment and business management platform called "GlowBook".
+
+The final result must include both a modern Mobile Application (Android & iOS) and a Responsive Website (Desktop & Tablet) that belong to the same design system. The mobile application must be the primary focus, while the website should complement it with an elegant admin and customer web interface.
+
+IMPORTANT:
+The application should look like a real commercial product that could be published on the Apple App Store and Google Play Store today.
+
+The design must be elegant, luxurious, feminine, modern, clean, minimal, spacious and trustworthy.
+
+The interface should be heavily supported with beautiful visuals including realistic beauty treatment photos, professional salon imagery, premium icons, elegant illustrations, customer avatars, employee profile photos, service thumbnails and photorealistic mobile & desktop mockups.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+LANGUAGE
+
+Every single UI element MUST be written ONLY in Turkish.
+
+This includes:
+
+• Buttons
+• Titles
+• Navigation
+• Menus
+• Forms
+• Placeholders
+• Notifications
+• Dialogs
+• Error Messages
+• Success Messages
+• Settings
+• Calendar
+• Every visible text
+
+Absolutely NO English should appear inside the application.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COLOR PALETTE
+
+The interface must be predominantly WHITE.
+
+White should always be the main background color.
+
+Use soft pink generously throughout the application for visual identity, while preserving a clean and airy appearance.
+
+Main Background
+#FFFFFF
+
+Secondary Background
+#FFF8FB
+
+Primary Pink
+#FFD1DC
+
+Secondary Pink
+#F8BBD0
+
+Accent Pink
+#EC5A8C
+
+Luxury Gold
+#D4AF37
+
+Primary Text
+#2E2E2E
+
+Secondary Text
+#666666
+
+Borders
+#EEEEEE
+
+Pink should be used for:
+
+• Primary Buttons
+• Icons
+• Active Tabs
+• Selected Cards
+• Progress Bars
+• Calendar Selection
+• Badges
+• Navigation Indicators
+• Package Cards
+• Appointment Status
+• Floating Buttons
+
+The application should feel bright, luxurious and feminine rather than overly colorful.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DESIGN STYLE
+
+Apple Human Interface Guidelines
+
+Material Design 3
+
+Airbnb
+
+Stripe
+
+Notion
+
+Luxury Beauty Clinic
+
+Minimal SaaS
+
+Premium Cosmetic Brands
+
+Rounded corners
+
+Soft shadows
+
+Large cards
+
+Lots of white space
+
+Modern typography
+
+Beautiful spacing
+
+Consistent design system
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BRAND
+
+GlowBook
+
+Slogan
+
+"Güzelliği planlamanın en kolay yolu"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GENERATE THE FOLLOWING SCREENS
+
+1. Landing Page
+
+GlowBook logo
+
+Hero section
+
+Beautiful beauty illustration
+
+Navigation
+
+Anasayfa
+
+Hakkımızda
+
+Hizmetler
+
+Paketler
+
+İletişim
+
+Large button
+
+"Randevu Oluştur"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2. Authentication
+
+Beautiful centered popup
+
+Misafir Girişi
+
+Üye Girişi
+
+Giriş Yap
+
+Üye Ol
+
+Şifremi Unuttum
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3. Services
+
+Visual cards
+
+Realistic beauty photos
+
+Turkish market prices
+
+Lazer Epilasyon
+
+Hydrafacial
+
+Medikal Cilt Bakımı
+
+Kalıcı Oje
+
+Protez Tırnak
+
+Altın Oran Kaş
+
+İpek Kirpik
+
+Each card includes
+
+Image
+
+Duration
+
+Description
+
+Price
+
+Notice
+
+"Ödeme Salonda Yapılır"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4. Service Detail
+
+Large service image
+
+Description
+
+Duration
+
+Price
+
+Package options
+
+Book Appointment
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5. Laser Hair Removal
+
+Popup
+
+2 Bölge
+
+3 Bölge
+
+5 Bölge
+
+Tüm Vücut
+
+Package options
+
+6 Seans
+
+8 Seans
+
+10 Seans
+
+12 Seans
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6. Skin Care
+
+Hydrafacial
+
+Medikal Cilt Bakımı
+
+Anti Aging
+
+Nem Bakımı
+
+Leke Bakımı
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7. Nail Services
+
+Kalıcı Oje
+
+Protez Tırnak
+
+Nail Art
+
+Manikür
+
+Pedikür
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8. Eyebrows & Eyelashes
+
+Normal Kaş Alımı
+
+Altın Oran Kaş
+
+Kaş Laminasyonu
+
+Kirpik Lifting
+
+İpek Kirpik
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9. Appointment Booking
+
+Flow
+
+Hizmet
+
+↓
+
+Alt Hizmet
+
+↓
+
+Paket
+
+↓
+
+Personel
+
+↓
+
+Tarih
+
+↓
+
+Saat
+
+↓
+
+Onay
+
+Modern calendar
+
+Working hours
+
+09:00–18:00
+
+Employee cards with profile photos
+
+Toggle
+
+"İlk Müsait Zaman"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10. Available Time Slots
+
+Modern appointment cards
+
+Employee
+
+Service
+
+Date
+
+Time
+
+Pink button
+
+"Randevuyu Onayla"
+
+Success screen
+
+"Randevunuz başarıyla oluşturuldu."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11. Customer Dashboard
+
+Notification icon
+
+Yaklaşan Randevularım
+
+Geçmiş Randevularım
+
+Paketlerim
+
+Package tracking
+
+Toplam Seans
+
+Kullanılan Seans
+
+Kalan Seans
+
+Progress Bar
+
+Appointment card
+
+Cancel Button
+
+"Randevuyu İptal Et"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+12. Employee Dashboard
+
+Today's Appointments
+
+Calendar
+
+Customers
+
+Leave Requests
+
+Notifications
+
+Profile
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+13. Admin Dashboard
+
+Modern SaaS dashboard
+
+Sidebar
+
+Dashboard
+
+Randevular
+
+Müşteriler
+
+Personeller
+
+Hizmetler
+
+Paketler
+
+Çalışma Saatleri
+
+Tatiller
+
+Bildirimler
+
+Raporlar
+
+Ayarlar
+
+Weekly charts
+
+Monthly revenue
+
+Employee performance
+
+Popular services
+
+Service management
+
+Package management
+
+Weekly schedule
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMPONENTS
+
+Buttons
+
+Cards
+
+Calendar
+
+Bottom Navigation
+
+Dialogs
+
+Inputs
+
+Package Cards
+
+Employee Cards
+
+Appointment Cards
+
+Notification Cards
+
+Search Bar
+
+Badges
+
+Loading Screens
+
+Empty States
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+RESPONSIVE
+
+Generate
+
+iPhone
+
+Android
+
+Tablet
+
+Desktop Website
+
+Responsive Web Dashboard
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FINAL RESULT
+
+Create a premium commercial beauty platform.
+
+Everything must belong to one consistent design system.
+
+The presentation should look like an investor-ready UI/UX presentation.
+
+The interface must be visually rich, clean, luxurious, feminine, elegant and modern with WHITE as the dominant background and generous use of SOFT PINK accents throughout the application.
+
+Produce ultra-detailed 8K photorealistic presentation boards with multiple mobile screens, responsive web screens and realistic device mockups.

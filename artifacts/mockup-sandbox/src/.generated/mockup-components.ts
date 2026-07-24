@@ -5,5 +5,6 @@ export const modules: ModuleMap = {
   "./components/mockups/glowbook/Booking.tsx": () => import("../components/mockups/glowbook/Booking.tsx"),
   "./components/mockups/glowbook/Customer.tsx": () => import("../components/mockups/glowbook/Customer.tsx"),
   "./components/mockups/glowbook/Landing.tsx": () => import("../components/mockups/glowbook/Landing.tsx"),
+  "./components/mockups/glowbook/Notifications.tsx": () => import("../components/mockups/glowbook/Notifications.tsx"),
   "./components/mockups/glowbook/Services.tsx": () => import("../components/mockups/glowbook/Services.tsx")
 };

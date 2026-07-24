@@ -13,6 +13,7 @@ export function MobileShell({ children, active = "Ana Sayfa" }: { children: Reac
     { label: "Ana Sayfa", icon: Home },
     { label: "Keşfet", icon: Search },
     { label: "Randevular", icon: CalendarDays },
+    { label: "Bildirimler", icon: Bell },
     { label: "Profil", icon: Users },
   ];
   return <div className="gb-mobile-frame"><div className="gb-mobile-inner">{children}</div><div className="gb-bottom-nav">{items.map(({ label, icon: Icon }) => <button key={label} className={active === label ? "active" : ""} onClick={() => undefined}><Icon /><span>{label}</span></button>)}</div></div>;

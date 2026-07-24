@@ -4,7 +4,11 @@ export const modules: ModuleMap = {
   "./components/mockups/glowbook/Admin.tsx": () => import("../components/mockups/glowbook/Admin.tsx"),
   "./components/mockups/glowbook/Booking.tsx": () => import("../components/mockups/glowbook/Booking.tsx"),
   "./components/mockups/glowbook/Customer.tsx": () => import("../components/mockups/glowbook/Customer.tsx"),
+  "./components/mockups/glowbook/EmployeeLogin.tsx": () => import("../components/mockups/glowbook/EmployeeLogin.tsx"),
+  "./components/mockups/glowbook/GuestLogin.tsx": () => import("../components/mockups/glowbook/GuestLogin.tsx"),
+  "./components/mockups/glowbook/Home.tsx": () => import("../components/mockups/glowbook/Home.tsx"),
   "./components/mockups/glowbook/Landing.tsx": () => import("../components/mockups/glowbook/Landing.tsx"),
+  "./components/mockups/glowbook/MemberLogin.tsx": () => import("../components/mockups/glowbook/MemberLogin.tsx"),
   "./components/mockups/glowbook/Notifications.tsx": () => import("../components/mockups/glowbook/Notifications.tsx"),
   "./components/mockups/glowbook/Services.tsx": () => import("../components/mockups/glowbook/Services.tsx")
 };
